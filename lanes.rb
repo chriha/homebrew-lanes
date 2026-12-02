@@ -5,23 +5,23 @@
 class Lanes < Formula
   desc "Vim-style terminal UI for work items, with actions run in tmux sessions"
   homepage "https://github.com/chriha/lanes"
-  version "1.5.0"
+  version "1.5.1"
   license "MIT"
 
   depends_on "tmux"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/chriha/lanes/releases/download/v1.5.0/lanes_1.5.0_darwin_amd64.tar.gz"
-      sha256 "037fcb15457aeddc7d79793f825b1bfe582f271ba9e6812d4d57c1368dbf163d"
+      url "https://github.com/chriha/lanes/releases/download/v1.5.1/lanes_1.5.1_darwin_amd64.tar.gz"
+      sha256 "aad60980667811838288517c6daf9d5aa0e5e5067f25a1e03a07389cc31605fb"
 
       define_method(:install) do
         bin.install "lanes"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/chriha/lanes/releases/download/v1.5.0/lanes_1.5.0_darwin_arm64.tar.gz"
-      sha256 "4112a372f5715ad885868b089c15828da6296a99cc8a429cefe91dcd6f475904"
+      url "https://github.com/chriha/lanes/releases/download/v1.5.1/lanes_1.5.1_darwin_arm64.tar.gz"
+      sha256 "0afa96d66ad1fdc1c63ea6305b9c59ac68fca8c8afb1f3703002e7bb68f945ed"
 
       define_method(:install) do
         bin.install "lanes"
@@ -31,15 +31,15 @@ class Lanes < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chriha/lanes/releases/download/v1.5.0/lanes_1.5.0_linux_amd64.tar.gz"
-      sha256 "464efcb62fde41935201ed1c401da9808142f2cecc88262b658e18d9db2ad4be"
+      url "https://github.com/chriha/lanes/releases/download/v1.5.1/lanes_1.5.1_linux_amd64.tar.gz"
+      sha256 "baa03c4ac9aa092560942885d8ed111868c1b5328de8837789b75618368728a2"
       define_method(:install) do
         bin.install "lanes"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chriha/lanes/releases/download/v1.5.0/lanes_1.5.0_linux_arm64.tar.gz"
-      sha256 "9b16493674ed013d8e0e83f571d64f81b42f7d52b5f74504ed7eb4e898a29ed9"
+      url "https://github.com/chriha/lanes/releases/download/v1.5.1/lanes_1.5.1_linux_arm64.tar.gz"
+      sha256 "7235b3f548a8e7fb6e537522c3309fb4925f84514b10af6c3cd12cf408a51b2b"
       define_method(:install) do
         bin.install "lanes"
       end
